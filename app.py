@@ -11,7 +11,7 @@ except FileNotFoundError:
 
 
 # 1. Page Config
-st.set_page_config(page_title="สุขสันต์วันเกิด Max!", page_icon="🎨", layout="centered")
+st.set_page_config(page_title="Happy birthday", layout="centered")
 
 # 2. Game State
 if 'quiz_complete' not in st.session_state:
